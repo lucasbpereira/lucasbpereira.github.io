@@ -1,0 +1,28 @@
+<section class="get_started" id="trilhas">
+    <div class="header-text">
+      <app-title subtitle="escolha seu perfil">
+          O que te trouxe <span class="highlight">aqui?</span>
+      </app-title>
+      <p class="subtitle-desc">Selecione abaixo o caminho que faz mais sentido pra você.</p>
+    </div>
+
+    <div class="cards-container">
+        @for(item of perfil; track $index) {
+        <a [routerLink]="item.href" [fragment]="item.fragment" class="card perfil" [style.animationDelay]="$index * 100 + 'ms'">
+            <div class="glow-bg"></div>
+            <div class="content-relative">
+              <div class="icon-container">
+                  <ng-icon [name]="item.icon" size="26" color="white"></ng-icon>
+              </div>
+              <p class="tag">{{item.tag}}</p>
+              <h3 class="title">{{item.title}}</h3>
+              <p class="desc">{{item.desc}}</p>
+              <span class="cta">
+                {{item.cta}}
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+        </a>
+        }
+    </div>
+</section>

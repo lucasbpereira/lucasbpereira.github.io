@@ -1,13 +1,15 @@
 /* No seu componente .css ou .scss */
 .container_mouse {
   text-align: center;
-  color: white; /* Garanta que a cor seja visível */
+  color: white;
+  /* Garanta que a cor seja visível */
 }
 
 .mouse-btn {
   margin: 10px auto;
-  width: 20px; /* Aumentei levemente para facilitar o respiro */
+  width: 20px;
   height: 35px;
+  padding: 5px;
   border: 1px solid #fff;
   border-radius: 20px;
   display: block;
@@ -18,29 +20,32 @@
   display: block;
   width: 8px;
   height: 8px;
-  background: conic-gradient(from 45deg in oklch, #f3113b, #8a18f4, #fd3bc1, #f3113b);
+  background: #f3113b;
+  background: conic-gradient(from 45deg, #f3113b, #8a18f4, #fd3bc1, #f3113b);
   border-radius: 50%;
-
-  /* Centralização absoluta */
-  position: absolute;
-  top: 5px;
-  left: 50%;
-  transform: translateX(-50%); /* Centraliza horizontalmente */
-
-  /* Adicione o prefixo se necessário, mas navegadores modernos leem assim: */
-  animation: scrolling 1.5s linear infinite;
+  margin: 4px auto 0 auto;
+  position: relative;
+  animation: scrolling 1.8s cubic-bezier(0.15, 0.41, 0.69, 0.94) infinite !important;
 }
 
 @keyframes scrolling {
   0% {
     opacity: 0;
-    transform: translateX(-50%) translateY(0);
+    top: -6px;
   }
-  30% {
+
+  20% {
     opacity: 1;
+    top: -2px;
   }
+
+  60% {
+    opacity: 1;
+    top: 14px;
+  }
+
   100% {
     opacity: 0;
-    transform: translateX(-50%) translateY(15px);
+    top: 22px;
   }
 }

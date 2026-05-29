@@ -86,6 +86,9 @@
               "https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css"
             ]
           }
+        },
+        "deploy": {
+          "builder": "angular-cli-ghpages:deploy"
         }
       }
     }

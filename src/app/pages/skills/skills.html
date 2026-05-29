@@ -1,24 +1,22 @@
-<section class="skill-section">
-  <div class="skill-drawer">
-    <canvas #networkCanvas id="network"></canvas>
-
-    <div class="seo-text">
-      <h2>Minhas Habilidades Técnicas</h2>
-      <ul>
-        <li>Frontend: HTML5, CSS3, SCSS, JavaScript, ReactJs</li>
-        <li>Backend: PHP, MySQL, WordPress, Laravel</li>
-        <li>Ferramentas: Git, GitHub, Figma</li>
-      </ul>
-    </div>
+<section class="skill-section" id="skills">
+  <div class="header-text">
+    <app-title subtitle="tech stack">
+        Minha <span class="highlight">Stack</span>
+    </app-title>
+    <p class="subtitle-desc">Cada tecnologia aqui representa um capítulo da minha evolução.</p>
   </div>
-  <aside>
-    <ul>
-      @for(skill of skillsData; track $index) {
-        <li>
-          {{ skill.efficience }}
-          <app-progress-bar [value]="skill.efficience" [barColor]="'#F0F'"></app-progress-bar>
-        </li>
-      }
-    </ul>
-  </aside>
+
+  <div class="cards-container">
+    @for(stack of skillsData; track $index) {
+      <div class="card" [style.animationDelay]="$index * 100 + 'ms'">
+        <div class="card-indicator"></div>
+        <h3 class="card-title">{{ stack.title }}</h3>
+        <div class="chips-container">
+          @for(skill of stack.stack; track $index) {
+            <span class="chip">{{ skill }}</span>
+          }
+        </div>
+      </div>
+    }
+  </div>
 </section>

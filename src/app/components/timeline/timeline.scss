@@ -1,0 +1,185 @@
+.journey-wrapper {
+  position: relative;
+  margin-top: 0;
+  width: 100%;
+  min-width: 1000px;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  top: -1px;
+
+  .journey-header {
+    text-align: center;
+    margin: 6rem 0;
+
+    h2 {
+      color: #fff;
+      font-size: 4.5rem;
+      margin-bottom: 0.5rem;
+
+      .highlight-gradient {
+        background-image: conic-gradient(from 45deg in oklch, #f3113b, #8a18f4, #fd3bc1, #f3113b);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+      }
+    }
+
+    p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 1.5rem;
+      margin: 0;
+    }
+  }
+
+  .timeline {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+
+    .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, #f3113b, #8a18f4, #fd3bc1, #f3113b);
+      transform: translateX(-50%);
+      opacity: 0.8;
+    }
+
+    .timeline-item {
+      position: relative;
+      width: 100%;
+      margin-bottom: 4rem;
+      display: flex;
+
+      &:last-child {
+        margin-bottom: 2rem;
+      }
+
+      .timeline-point {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 2;
+
+        .icon-circle {
+          width: 44px;
+          height: 44px;
+          border-radius: 50%;
+          border: 2px solid #fd3bc1;
+          background: #000;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 0 15px rgba(253, 59, 193, 0.3);
+
+          svg {
+            width: 24px;
+            height: 24px;
+            color: #fd3bc1;
+          }
+        }
+
+        .pulse-animation {
+          animation: pulse-glow 2s infinite ease-in-out;
+        }
+      }
+
+      .timeline-content {
+        width: 45%;
+
+        .year-badge {
+          display: inline-block;
+          background: rgba(253, 59, 193, 0.15);
+          color: #fd3bc1;
+          padding: 0.3rem 1rem;
+          border-radius: 20px;
+          font-size: 1.1rem;
+          font-weight: bold;
+          margin-bottom: 1rem;
+          border: 1px solid rgba(253, 59, 193, 0.3);
+        }
+
+        h3 {
+          color: #fff;
+          font-size: 1.8rem;
+          margin: 0 0 0.8rem 0;
+        }
+
+        p {
+          color: rgba(255, 255, 255, 0.75);
+          line-height: 1.6;
+          font-size: 1.25rem;
+          margin: 0 0 1.2rem 0;
+        }
+
+        .tags {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.6rem;
+
+          span {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            transition: background 0.3s ease;
+
+            &:hover {
+              background: rgba(253, 59, 193, 0.2);
+            }
+          }
+        }
+      }
+
+      &.left {
+        justify-content: flex-start;
+
+        .timeline-content {
+          text-align: right;
+          padding-right: 3.5rem;
+
+          .tags {
+            justify-content: flex-end;
+          }
+        }
+      }
+
+      &.right {
+        justify-content: flex-end;
+
+        .timeline-content {
+          text-align: left;
+          padding-left: 3.5rem;
+
+          .tags {
+            justify-content: flex-start;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes pulse-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(253, 59, 193, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 15px rgba(253, 59, 193, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(253, 59, 193, 0);
+  }
+}

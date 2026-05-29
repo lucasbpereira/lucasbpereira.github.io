@@ -1,11 +1,10 @@
-
-
 .logo-box {
   width: 100dvw;
   height: 100dvh;
   position: relative;
   overflow: hidden;
   z-index: 10;
+  color: #000;
   background: #fff; // garante fundo preto se a imagem não carregar
 
   .scroll-down {
@@ -24,7 +23,8 @@
     flex-direction: column;
     gap: 1rem;
 
-    h1, span {
+    h1,
+    span {
       margin: 0;
     }
 
@@ -60,7 +60,8 @@
     align-items: flex-end;
     gap: 1rem;
 
-    h1, span {
+    h1,
+    span {
       margin: 0;
     }
 
@@ -79,7 +80,7 @@
     height: 100%;
     object-fit: cover;
     position: absolute;
-    top: 0;
+    top: 50px;
     left: 0;
     z-index: 1;
   }
@@ -95,8 +96,9 @@
     top: 0;
     left: 0;
     z-index: 2;
-    background: #000;  /* fallback for old browsers */
-    border-bottom: 1px solid #fff;
+    background: #000;
+    /* fallback for old browsers */
+    border-bottom: 1px solid var(--color-overlay-bg);
     mix-blend-mode: multiply;
 
     .logo {
@@ -105,7 +107,6 @@
       font-weight: 900;
 
       transform-origin: center center;
-      will-change: transform;
       white-space: nowrap;
     }
 
@@ -206,7 +207,7 @@
 
       button.nav-btn {
         background: transparent;
-        border: 1px solid rgba(255,255,255, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.3);
         border-radius: 50%;
         width: 50px;
         height: 50px;
@@ -217,7 +218,7 @@
         justify-content: center;
 
         &:hover:not(:disabled) {
-          background: rgba(255,255,255, 0.1);
+          background: rgba(255, 255, 255, 0.1);
           border-color: #fff;
         }
 
@@ -232,7 +233,7 @@
       width: 70%;
       position: relative;
 
-      h2{
+      h2 {
         color: #fff;
       }
 
@@ -251,25 +252,27 @@
     }
 
     .box-image {
-       position: relative;
-        width: 30%;
-        height: 259px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-        align-content: center;
-        flex-wrap: nowrap;
-        flex-direction: column;
+      position: relative;
+      width: 30%;
+      height: 259px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      align-content: center;
+      flex-wrap: nowrap;
+      flex-direction: column;
 
-        img {
-          width: 200px;
-          height: auto;
-          position: relative;
-          top: auto;
-          left: auto;
-        }
+      img {
+        width: 200px;
+        height: auto;
+        position: relative;
+        top: auto;
+        left: auto;
+      }
     }
+
+
 
 
     .fog {
@@ -280,9 +283,12 @@
       height: 100px;
       opacity: 0;
       pointer-events: none;
-      background: #000000;  /* fallback for old browsers */
-      background: -webkit-linear-gradient(to top, #ffffff, rgba(0, 0, 0, 0));  /* Chrome 10-25, Safari 5.1-6 */
-      background: linear-gradient(to top, #ffffff, rgba(0, 0, 0, 0)); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+      background: #000000;
+      /* fallback for old browsers */
+      background: -webkit-linear-gradient(to top, #ffffff, rgba(0, 0, 0, 0));
+      /* Chrome 10-25, Safari 5.1-6 */
+      background: linear-gradient(to top, #ffffff, rgba(0, 0, 0, 0));
+      /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
     }
   }
 }

@@ -1,6 +1,5 @@
-
 <div class="logo-box" #logoPrincipal>
-  <img [src]="image" alt="Imagem do Rio de Janeiro">
+  <img class="my_picture" [src]="image" alt="Uma foto minha, Lucas Barbosa Pereira">
   <div class="left-box">
     <span class="hello">Hello world! I'm</span>
     <h1 #myName class="myName">Lucas Barbosa Pereira</h1>
@@ -10,27 +9,28 @@
     <span class="hello">Mid-level</span>
     <h1 class="myJob">Software Engineer</h1>
     <span class="myAge">at Mestra Informática, Rio de Janeiro</span>
+
   </div>
   <app-scroll-down class="scroll-down" />
   <div class="mask-overlay">
     <h1 class="logo">{{logo}}</h1>
 
-   <div class="carousel-wrapper">
+    <!-- <div class="carousel-wrapper">
 
       <div class="carousel-track">
 
-        @for (item of items; track $index) {
+        _for (item of items; track $index) {
           <div class="container carousel-slide">
             <div class="box-text">
               <div class="title">
-                <h2>{{ item.preTitle }}</h2>
-                <h2 class="highlight">{{ item.highlight }}</h2>
-                <h2>{{ item.postTitle }}</h2>
+                <h2>{ { item.preTitle } }</h2>
+                <h2 class="highlight">{ { item.highlight } }</h2>
+                <h2>{ { item.postTitle } }</h2>
               </div>
-              <p class="subtitle">{{ item.description }}</p>
+              <p class="subtitle">{ { item.description } }</p>
             </div>
             <div class="box-image">
-              <img [src]="item.image" [alt]="item.alt">
+              <img [src]="'item.image'" [alt]="'item.alt'">
             </div>
           </div>
         }
@@ -38,18 +38,22 @@
       </div>
 
       <div class="controls">
-        <button (click)="prevSlide()" [disabled]="currentSlideIndex() === 0" class="nav-btn prev">
-            <svg [ngxiIconoir]="iconoirArrowLeft" color="#fff"></svg>
+        <button dir-click="prevSlide()" [disabled]="'currentSlideIndex() === 0'" class="nav-btn prev">
+            <svg dir-ngxiIconoir="iconoirArrowLeft" color="#fff"></svg>
         </button>
 
-        <button (click)="nextSlide()" [disabled]="currentSlideIndex() === items.length - 1" class="nav-btn next">
-          <svg [ngxiIconoir]="iconoirArrowRight" color="#fff"></svg>
+        <button dir-click="nextSlide()" [disabled]="'currentSlideIndex() === items.length - 1'" class="nav-btn next">
+          <svg dir-ngxiIconoir="iconoirArrowRight" color="#fff"></svg>
         </button>
       </div>
 
-    </div>
+    </div> -->
 
-    <div class="fog"></div>
+    <!-- <app-timeline></app-timeline> -->
+    <app-get-started></app-get-started>
+    <!-- <div class="fog"></div> -->
   </div>
 </div>
+<app-timeline></app-timeline>
 <app-skills />
+<app-quote id="quote" />

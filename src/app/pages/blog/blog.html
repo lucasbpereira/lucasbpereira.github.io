@@ -1,0 +1,29 @@
+<section class="blog-page">
+    <a routerLink="/" class="back-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="back-icon"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        Voltar para o início
+    </a>
+    <div class="header-section">
+        <app-title subtitle="dicas e tutoriais">
+            Blog do <span class="highlight">Lucas</span>
+        </app-title>
+        <p class="subtitle-desc">Artigos sobre programação, carreira em tecnologia e as ferramentas que utilizo no meu dia a dia.</p>
+    </div>
+
+    <div class="posts-grid">
+        @for(post of posts; track $index) {
+        <article class="post-card glass-panel" [style.animationDelay]="$index * 150 + 'ms'">
+            <div class="post-meta">
+                <span class="category"><ng-icon name="iconoirBookStack"></ng-icon> {{post.category}}</span>
+                <span class="read-time"><ng-icon name="iconoirClock"></ng-icon> {{post.readTime}}</span>
+            </div>
+            <h2 class="post-title">{{post.title}}</h2>
+            <p class="post-excerpt">{{post.excerpt}}</p>
+            <div class="post-footer">
+                <span class="date">{{post.date}}</span>
+                <a href="#" class="read-more">Ler artigo <ng-icon name="iconoirArrowRight"></ng-icon></a>
+            </div>
+        </article>
+        }
+    </div>
+</section>
