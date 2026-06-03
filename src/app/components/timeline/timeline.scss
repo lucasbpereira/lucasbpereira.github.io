@@ -2,7 +2,6 @@
   position: relative;
   margin-top: 0;
   width: 100%;
-  min-width: 1000px;
   padding: 0 2rem;
   display: flex;
   flex-direction: column;
@@ -181,5 +180,50 @@
 
   100% {
     box-shadow: 0 0 0 0 rgba(253, 59, 193, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .journey-wrapper {
+    padding: 0 1.6rem;
+    
+    .journey-header {
+      margin: 4rem 0;
+      
+      h2 {
+        font-size: 3.2rem;
+      }
+    }
+
+    .timeline {
+      padding-top: 2rem;
+
+      .timeline-line {
+        left: 2.2rem; // align line to the left
+        transform: none;
+      }
+
+      .timeline-item {
+        width: 100%;
+        margin-bottom: 3.2rem;
+        justify-content: flex-start !important;
+
+        .timeline-point {
+          left: 2.2rem;
+          transform: translateX(-50%);
+        }
+
+        .timeline-content {
+          width: calc(100% - 4.4rem) !important;
+          padding-left: 2.4rem !important;
+          padding-right: 0 !important;
+          text-align: left !important;
+
+          .tags {
+            justify-content: flex-start !important;
+          }
+        }
+      }
+    }
   }
 }

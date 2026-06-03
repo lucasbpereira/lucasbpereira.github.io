@@ -169,3 +169,30 @@
         transform: translateY(0);
     }
 }
+
+@media (max-width: 768px) {
+    .blog-page {
+        padding: 6rem 1.6rem;
+
+        .header-section {
+            margin-bottom: 4rem;
+
+            .subtitle-desc {
+                font-size: 1.5rem;
+            }
+        }
+
+        .post-card {
+            padding: 2.4rem 2rem;
+            
+            .post-title {
+                font-size: 1.8rem;
+            }
+
+            .post-excerpt {
+                font-size: 1.4rem;
+                margin-bottom: 2.4rem;
+            }
+        }
+    }
+}
